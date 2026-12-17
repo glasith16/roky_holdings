@@ -13,15 +13,7 @@ A responsive corporate website built with HTML, CSS, JavaScript, PHP and MySQL.
 3. Open `http://localhost/phpmyadmin` and create a database named `roky_holdings`.
 4. Import `database.sql` into that database.
 5. Open `config/database.php` and update the database username/password if yours differ.
-6. Visit `http://localhost/roky-holdings-website/setup_admin.php` once to create the first administrator.
-7. Sign in at `http://localhost/roky-holdings-website/admin/login.php`.
-8. **Delete `setup_admin.php` after creating the administrator.**
-
-## Initial admin credentials
-- Email: `admin@rokyholdings.lk`
-- Password: `ChangeMe@123`
-
-Change the password immediately after first login. The starter admin page currently provides secure login/logout and project management.
+6. Sign in at `http://localhost/roky-holdings-website/admin/login.php` using an administrator account provisioned securely for your environment.
 
 ## Before publishing
 - Company contact details, address and the verified LinkedIn company page are configured in `includes/site_data.php`. Confirm them with the company before publishing.
@@ -29,7 +21,6 @@ Change the password immediately after first login. The starter admin page curren
 - Add the company's real logo and approved project photographs.
 - Configure HTTPS, strong database credentials, backups and production error logging.
 - Restrict upload permissions and review uploaded files before deployment.
-- Delete `setup_admin.php` after setup.
 
 ## Navigation and company information update
 - The Services menu is grouped into Water Treatment, Wastewater Management and Civil Construction, with the subtopics reflected on `services.php`.
